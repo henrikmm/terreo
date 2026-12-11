@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a primeira coleção da Terreo: peças leves, cores naturais e formas que acompanham seu dia.">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Terreo | Coleção Terra e sal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="mast" id="inicio">
+    <div class="shell">
+      <a class="wordmark" href="index.html" aria-label="Terreo, início"><span class="brand">terreo.</span><small>Roupa de todo dia</small></a>
+      <nav aria-label="Menu principal">
+        <a id="menu-colecao" href="colecao.html" aria-current="page">Coleção</a>
+        <a id="menu-sobre" href="index.html#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell catalog">
+    <section class="collection" id="colecao" aria-labelledby="titulo-colecao">
+      <div class="catalog-kicker"><a id="colecao-voltar-inicio" href="index.html">← Voltar ao início</a></div>
+      <div class="section-head"><div><p class="eyebrow">Feitas pra combinar</p><h1 id="titulo-colecao" class="catalog-title">A coleção</h1></div><p>Três peças pra começar.</p></div>
+      <div class="grid">
+        <article class="product"><div class="art oat"><span>Algodão</span><svg viewBox="0 0 328 240" aria-hidden="true"><path d="M80 67 118 44l20-4c8 19 43 19 52 0l20 4 38 23-21 43-24-11 2 101H123l2-101-24 11Z" fill="currentColor" stroke="#241d18" stroke-opacity=".22" stroke-width="2"/><path d="M138 40q8 20 26 20t26-20M126 100l4-22m73 22-5-22m-74 114h80m-110-96 14 7m111 0 16-7" fill="none" stroke="#241d18" stroke-opacity=".26" stroke-width="2"/><path d="M154 52q10 5 20 0" stroke="#fff" stroke-opacity=".5" fill="none"/></svg><span class="piece">01</span></div><div class="product-info"><div><h3>Camiseta Brisa</h3><p>Off-white · corte reto</p></div><strong>R$ 89,90</strong></div></article>
+        <article class="product" id="linho" aria-label="Leveza do linho: Camisa Dunas"><div class="art sand"><span>Linho</span><svg viewBox="0 0 328 240" aria-hidden="true"><path d="m82 63 49-23 32 11 33-11 49 23 15 100-35 7-19-77 1 108h-87l1-108-19 77-35-7z" fill="currentColor" stroke="#241d18" stroke-opacity=".35" stroke-width="2"/><path d="m131 40 32 11-20 27-13-23zm65 0-33 11 20 27 14-23z" fill="#b8aa8f" stroke="#241d18" stroke-opacity=".28"/><path d="M163 53v148m-40-8h82m-65-94h17v26h-17z" fill="none" stroke="#241d18" stroke-opacity=".28" stroke-width="2"/><path d="M168 86v1m0 22v1m0 22v1m0 22v1m0 22v1" stroke="#fff9ea" stroke-linecap="round" stroke-width="3"/></svg><span class="piece">02</span></div><div class="product-info"><div><h3>Camisa Dunas</h3><p>Areia · modelagem solta</p></div><strong>R$ 189,90</strong></div></article>
+        <article class="product" id="sarja" aria-label="Sarja sem esforço: Calça Horizonte"><div class="art leaf"><span>Sarja</span><svg viewBox="0 0 328 240" aria-hidden="true"><path d="M117 41h94l13 163-47 2-13-110-13 110-47-2z" fill="currentColor" stroke="#241d18" stroke-opacity=".35" stroke-width="2"/><path d="M116 55h96m-78 1c-3 17-7 21-21 25m81-25c3 17 7 21 21 25m-51-27v40m-57 103 42 2m29 0 43-2" fill="none" stroke="#f6e7c2" stroke-opacity=".35" stroke-width="2"/><circle cx="164" cy="49" r="2" fill="#f6e7c2"/></svg><span class="piece">03</span></div><div class="product-info"><div><h3>Calça Horizonte</h3><p>Oliva · perna reta</p></div><strong>R$ 219,90</strong></div></article>
+      </div>
+      <div class="minor">
+        <button type="button" id="botao-guia" aria-expanded="false" aria-controls="guia-medidas">Ver guia de medidas</button>
+        <div class="guide" id="guia-medidas" hidden><p>Meça uma peça que já veste bem e compare as medidas. Para a Camiseta Brisa, a largura de peito é 50 cm no P, 53 cm no M e 56 cm no G.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell"><span>Terreo · Coleção Terra e sal</span></div></footer>
+  <script>
+    const botaoGuia = document.getElementById('botao-guia');
+    const guiaMedidas = document.getElementById('guia-medidas');
+    botaoGuia.addEventListener('click', () => {
+      const abrir = guiaMedidas.hidden;
+      guiaMedidas.hidden = !abrir;
+      botaoGuia.setAttribute('aria-expanded', String(abrir));
+      botaoGuia.textContent = abrir ? 'Fechar guia de medidas' : 'Ver guia de medidas';
+    });
+  </script>
+</body>
+</html>

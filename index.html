@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a primeira coleção da Terreo: peças leves, cores naturais e formas que acompanham seu dia.">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Terreo | Vista sem pressa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="mast" id="inicio">
+    <div class="shell">
+      <a class="wordmark" href="#inicio" aria-label="Terreo, início"><span class="brand">terreo.</span><small>Roupa de todo dia</small></a>
+      <nav aria-label="Menu principal">
+        <a id="menu-colecao" href="colecao.html">Coleção</a>
+        <a id="menu-sobre" href="#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-text">
+        <p class="eyebrow">Coleção 01 · Terra e sal</p>
+        <h1 id="titulo">Vista sem<br>pressa.</h1>
+        <p>Peças leves, cores naturais e formas soltas pra vestir desde o primeiro café até o fim do dia.</p>
+        <a class="cta" id="cta-oferta" href="colecao.html">Ver coleção</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 328 265" style="color:#d2be99"><ellipse cx="168" cy="211" rx="105" ry="13" fill="#483226" opacity=".24"/><g transform="translate(2 8) scale(1.01)"><path d="m82 63 49-23 32 11 33-11 49 23 15 100-35 7-19-77 1 108h-87l1-108-19 77-35-7z" fill="currentColor" stroke="#241d18" stroke-opacity=".35" stroke-width="2"/><path d="m131 40 32 11-20 27-13-23zm65 0-33 11 20 27 14-23z" fill="#b8aa8f" stroke="#241d18" stroke-opacity=".28"/><path d="M163 53v148m-40-8h82m-65-94h17v26h-17z" fill="none" stroke="#241d18" stroke-opacity=".28" stroke-width="2"/><path d="M168 86v1m0 22v1m0 22v1m0 22v1m0 22v1" stroke="#fff9ea" stroke-linecap="round" stroke-width="3"/></g></svg>
+        <span class="edition">01 / Linho areia</span>
+      </div>
+    </section>
+    <section class="promos" id="campanhas" aria-roledescription="carrossel" aria-labelledby="titulo-campanhas">
+      <div class="promo-head">
+        <h2 id="titulo-campanhas" class="eyebrow">Em destaque</h2>
+        <div class="promo-controls" id="controles-campanha" hidden>
+          <button type="button" id="carrossel-pausa" aria-controls="slides-campanha">Pausar</button>
+          <button type="button" id="carrossel-anterior" aria-controls="slides-campanha" aria-label="Campanha anterior">←</button>
+          <span id="carrossel-contador" aria-hidden="true">01 / 02</span>
+          <button type="button" id="carrossel-proximo" aria-controls="slides-campanha" aria-label="Próxima campanha">→</button>
+        </div>
+      </div>
+      <div id="slides-campanha" aria-live="off">
+        <div class="promo-slide" role="group" aria-roledescription="slide" aria-label="1 de 2">
+          <a class="promo-link linen" id="banner-campanha" href="colecao.html#linho">
+            <span class="promo-copy"><span class="eyebrow">01 / Fibras naturais</span><strong>Leveza do linho.</strong><span class="promo-desc">Textura natural e um corte solto, da manhã ao fim da tarde.</span><span class="promo-action">Conhecer a Camisa Dunas <span aria-hidden="true">↗</span></span></span>
+            <span class="promo-art" aria-hidden="true"><i></i><i></i><i></i></span>
+          </a>
+        </div>
+        <div class="promo-slide" role="group" aria-roledescription="slide" aria-label="2 de 2">
+          <a class="promo-link twill" id="banner-campanha-sarja" href="colecao.html#sarja">
+            <span class="promo-copy"><span class="eyebrow">02 / Tons da terra</span><strong>Sarja sem esforço.</strong><span class="promo-desc">Um tom de oliva, caimento reto e espaço pra se mover.</span><span class="promo-action">Conhecer a Calça Horizonte <span aria-hidden="true">↗</span></span></span>
+            <span class="promo-art" aria-hidden="true"><i></i><i></i><i></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="home-story" id="sobre" aria-labelledby="titulo-sobre">
+      <h2 id="titulo-sobre">Sobre a Terreo</h2>
+      <p>Poucas peças, tons que conversam e roupa que você quer repetir.</p>
+    </section>
+  </main>
+  <footer><div class="shell"><span>Terreo · Coleção Terra e sal</span></div></footer>
+  <script src="carrossel.js" defer></script>
+</body>
+</html>
